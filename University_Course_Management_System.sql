@@ -3,12 +3,7 @@
 CREATE DATABASE IF NOT EXISTS university_management;
 USE university_management;
 
--- Drop tables in child-to-parent order so this script can be rerun.
-DROP TABLE IF EXISTS Enrollments;
-DROP TABLE IF EXISTS Instructors;
-DROP TABLE IF EXISTS Courses;
-DROP TABLE IF EXISTS Students;
-DROP TABLE IF EXISTS Departments;
+
 
 
 -- 1. TABLE CREATION
